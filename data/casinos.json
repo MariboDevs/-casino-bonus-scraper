@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T05:28:39.1899187+00:00",
-  "runId": "01a23a60-3552-7923-8435-cdc2599618f6",
+  "generatedAt": "2026-12-04T05:21:43.0668712+00:00",
+  "runId": "01a23f80-3699-7fe3-bb54-c97e2d5cf3b2",
   "source": "casinoguide.co.uk",
   "outcome": "partiallySucceeded",
   "casinos": [
@@ -23,7 +23,7 @@
         "notes": []
       },
       "extractedBy": "azure-openai:gpt-5.5-2026-04-24",
-      "extractedAt": "2026-12-03T05:28:35.6477185+00:00",
+      "extractedAt": "2026-12-04T05:21:39.3440377+00:00",
       "answerReused": true
     },
     {
@@ -50,7 +50,7 @@
         "notes": []
       },
       "extractedBy": "azure-openai:gpt-5.5-2026-04-24",
-      "extractedAt": "2026-12-03T05:28:39.1821211+00:00",
+      "extractedAt": "2026-12-04T05:21:43.0545601+00:00",
       "answerReused": true
     }
   ],
